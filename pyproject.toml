@@ -1,0 +1,21 @@
+[project]
+name = "retrograde-zodiac"
+version = "0.1.0"
+description = "Market Data & Announcement System"
+dependencies = [
+    "pandas",
+    "pydantic",
+    "sqlalchemy>=2.0",
+    "yfinance",
+]
+
+[project.optional-dependencies]
+test = [
+    "pytest",
+]
+dev = [
+    "alembic",
+]
+
+[tool.uv]
+managed = true

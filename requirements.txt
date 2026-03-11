@@ -1,0 +1,6 @@
+pandas
+pydantic
+sqlalchemy>=2.0
+yfinance
+pytest
+alembic
